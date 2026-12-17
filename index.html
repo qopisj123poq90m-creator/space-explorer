@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the universe, discover planets, galaxies, black holes and space missions.">
+  <meta name="theme-color" content="#050814">
+  <title>SPACE EXPLORER | Discover the Universe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="stars-background" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="logo">SPACE<span>EXPLORER</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#solar-system">Solar System</a></li>
+        <li><a href="#planets">Planets</a></li>
+        <li><a href="#galaxies">Galaxies</a></li>
+        <li><a href="#black-holes">Black Holes</a></li>
+        <li><a href="#missions">Missions</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content container">
+        <p class="eyebrow">A JOURNEY BEYOND EARTH</p>
+        <h1>EXPLORE THE<br><span>UNIVERSE</span></h1>
+        <p class="hero-description">Discover the mysteries of space, from our solar system to the farthest galaxies.</p>
+        <a href="#solar-system" class="primary-button">START EXPLORING <span>↗</span></a>
+        <div class="hero-stats">
+          <div><strong>8</strong><span>PLANETS</span></div>
+          <div><strong>1</strong><span>STAR SYSTEM</span></div>
+          <div><strong>∞</strong><span>DISCOVERIES</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true"><div class="hero-planet"></div></div>
+    </section>
+
+    <section class="facts-section section container">
+      <div class="section-heading">
+        <p class="eyebrow">DID YOU KNOW?</p>
+        <h2>Beyond <span>Imagination</span></h2>
+      </div>
+      <div class="facts-grid">
+        <article class="fact-card">
+          <span class="fact-number">01</span>
+          <h3>Light Travel</h3>
+          <p>Sunlight takes approximately 8 minutes and 20 seconds to reach Earth.</p>
+        </article>
+        <article class="fact-card">
+          <span class="fact-number">02</span>
+          <h3>Neutron Stars</h3>
+          <p>A small amount of neutron-star material can have an extraordinary mass.</p>
+        </article>
+        <article class="fact-card">
+          <span class="fact-number">03</span>
+          <h3>Galactic Future</h3>
+          <p>The Milky Way and Andromeda are expected to merge billions of years from now.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="solar-section section" id="solar-system">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">OUR COSMIC NEIGHBORHOOD</p>
+          <h2>The Solar <span>System</span></h2>
+          <p>Eight planets orbiting one extraordinary star.</p>
+        </div>
+        <div class="solar-visual" aria-label="Illustration of the solar system">
+          <div class="solar-orbit orbit-one"><span class="orbit-planet mercury"></span></div>
+          <div class="solar-orbit orbit-two"><span class="orbit-planet venus"></span></div>
+          <div class="solar-orbit orbit-three"><span class="orbit-planet earth"></span></div>
+          <div class="solar-orbit orbit-four"><span class="orbit-planet mars"></span></div>
+          <div class="solar-orbit orbit-five"><span class="orbit-planet jupiter"></span></div>
+          <div class="solar-orbit orbit-six"><span class="orbit-planet saturn"></span></div>
+          <div class="solar-orbit orbit-seven"><span class="orbit-planet uranus"></span></div>
+          <div class="solar-orbit orbit-eight"><span class="orbit-planet neptune"></span></div>
+          <div class="solar-sun"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="planets-section section container" id="planets">
+      <div class="section-heading">
+        <p class="eyebrow">MEET OUR NEIGHBORS</p>
+        <h2>The Eight <span>Planets</span></h2>
+        <p>Explore the unique worlds of our solar system.</p>
+      </div>
+
+      <div class="planet-grid">
+        <article class="planet-card" data-planet="mercury">
+          <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=900" alt="Mercury and the rocky planets" loading="lazy">
+          <div class="planet-info"><span>01 / TERRESTRIAL</span><h3>Mercury</h3><p>The smallest planet and the closest to the Sun.</p><button class="discover-button" data-planet="mercury">DISCOVER MORE ↗</button></div>
+        </article>
+        <article class="planet-card" data-planet="venus">
+          <img src="https://images.unsplash.com/photo-1614732484003-ef9881555dc3?w=900" alt="Venus-inspired planetary view" loading="lazy">
+          <div class="planet-info"><span>02 / TERRESTRIAL</span><h3>Venus</h3><p>A world of extreme heat and a dense atmosphere.</p><button class="discover-button" data-planet="venus">DISCOVER MORE ↗</button></div>
+        </article>
+        <article class="planet-card" data-planet="earth">
+          <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=900" alt="Earth from space" loading="lazy">
+          <div class="planet-info"><span>03 / TERRESTRIAL</span><h3>Earth</h3><p>Our home, the only world currently known to support life.</p><button class="discover-button" data-planet="earth">DISCOVER MORE ↗</button></div>
+        </article>
+        <article class="planet-card" data-planet="mars">
+          <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=900" alt="Mars-inspired red planet" loading="lazy">
+          <div class="planet-info"><span>04 / TERRESTRIAL</span><h3>Mars</h3><p>The Red Planet, home to the largest volcano in the solar system.</p><button class="discover-button" data-planet="mars">DISCOVER MORE ↗</button></div>
+        </article>
+        <article class="planet-card" data-planet="jupiter">
+          <img src="https://images.unsplash.com/photo-1630839437035-dac17da580d0?w=900" alt="Jupiter-inspired gas giant" loading="lazy">
+          <div class="planet-info"><span>05 / GAS GIANT</span><h3>Jupiter</h3><p>The largest planet, famous for its Great Red Spot.</p><button class="discover-button" data-planet="jupiter">DISCOVER MORE ↗</button></div>
+        </article>
+        <article class="planet-card" data-planet="saturn">
+          <img src="https://images.unsplash.com/photo-1614732484003-ef9881555dc3?w=900" alt="Saturn-inspired ringed planet" loading="lazy">
+          <div class="planet-info"><span>06 / GAS GIANT</span><h3>Saturn</h3><p>A magnificent gas giant with a spectacular ring system.</p><button class="discover-button" data-planet="saturn">DISCOVER MORE ↗</button></div>
+        </article>
+        <article class="planet-card" data-planet="uranus">
+          <img src="https://images.unsplash.com/photo-1614728423169-3f65fd722b7e?w=900" alt="Uranus-inspired ice giant" loading="lazy">
+          <div class="planet-info"><span>07 / ICE GIANT</span><h3>Uranus</h3><p>An ice giant that rotates on an extreme tilt.</p><button class="discover-button" data-planet="uranus">DISCOVER MORE ↗</button></div>
+        </article>
+        <article class="planet-card" data-planet="neptune">
+          <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=900" alt="Neptune-inspired blue planet" loading="lazy">
+          <div class="planet-info"><span>08 / ICE GIANT</span><h3>Neptune</h3><p>A distant blue world with powerful winds.</p><button class="discover-button" data-planet="neptune">DISCOVER MORE ↗</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="galaxies-section section" id="galaxies">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">BILLIONS OF STARS</p><h2>Discover <span>Galaxies</span></h2></div>
+        <div class="galaxy-grid">
+          <article class="galaxy-card"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1200" alt="Colorful deep-space nebula" loading="lazy"><div><h3>Milky Way</h3><p>Our home galaxy.</p></div></article>
+          <article class="galaxy-card"><img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?w=1200" alt="Distant galaxy in space" loading="lazy"><div><h3>Andromeda</h3><p>Our neighboring major galaxy.</p></div></article>
+          <article class="galaxy-card"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200" alt="Earth and deep space" loading="lazy"><div><h3>Deep Space</h3><p>A universe full of mysteries.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="blackhole-section section" id="black-holes">
+      <div class="container blackhole-content">
+        <div>
+          <p class="eyebrow">BEYOND THE EVENT HORIZON</p>
+          <h2>Into the <span>Unknown</span></h2>
+          <p>Black holes are regions of spacetime where gravity is so strong that nothing, not even light, can escape from within the event horizon.</p>
+          <a href="#missions" class="secondary-button">EXPLORE SPACE MISSIONS ↗</a>
+        </div>
+        <div class="blackhole-visual" role="img" aria-label="Black hole illustration"></div>
+      </div>
+    </section>
+
+    <section class="missions-section section container" id="missions">
+      <div class="section-heading"><p class="eyebrow">HUMANITY'S GREATEST JOURNEYS</p><h2>Space <span>Missions</span></h2></div>
+      <div class="mission-grid">
+        <article class="mission-card"><h3>James Webb</h3><p>Observing the universe in infrared light and studying distant galaxies.</p></article>
+        <article class="mission-card"><h3>Hubble Telescope</h3><p>Revealing extraordinary details of the universe for decades.</p></article>
+        <article class="mission-card"><h3>Apollo Missions</h3><p>Humanity's historic journey to the Moon.</p></article>
+        <article class="mission-card"><h3>Mars Exploration</h3><p>Robotic explorers investigating the Red Planet.</p></article>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="container">
+        <p class="eyebrow">OUR MISSION</p>
+        <h2>Curiosity Has <span>No Limits.</span></h2>
+        <p>SPACE EXPLORER is an educational project designed to make astronomy and space science accessible, exciting and inspiring.</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="planet-modal" id="planet-modal" aria-labelledby="modal-title">
+    <button class="modal-close" aria-label="Close dialog">×</button>
+    <div class="modal-content"><h2 id="modal-title">Planet</h2><p id="modal-description"></p></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <a href="#home" class="logo">SPACE<span>EXPLORER</span></a>
+      <p>Explore beyond the limits of imagination.</p>
+      <p class="copyright">© 2026 SPACE EXPLORER. Educational project.</p>
+    </div>
+  </footer>
+</body>
+</html>
